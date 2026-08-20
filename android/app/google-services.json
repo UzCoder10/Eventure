@@ -1,0 +1,123 @@
+{
+  "project_info": {
+    "project_number": "118657676090",
+    "project_id": "eventure-uz",
+    "storage_bucket": "eventure-uz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118657676090:android:f2fd4684d45aa770f65603",
+        "android_client_info": {
+          "package_name": "com.startup.eventure.eventure"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "118657676090-52b99g6l6gcvs25mp4dl7ck8i73i2jm6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.startup.eventure.eventure",
+            "certificate_hash": "17842179ef0e5616ea96c7d4b0bcc5bb9dd268e1"
+          }
+        },
+        {
+          "client_id": "118657676090-e6qbp5ooi2v72pm48brbtnapb71liqr6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.startup.eventure.eventure",
+            "certificate_hash": "da759dff94dd45f22a9f5edb28c432dfee476157"
+          }
+        },
+        {
+          "client_id": "118657676090-ptcp7n5e4v2h983hkff2erbm07av9jae.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.startup.eventure.eventure",
+            "certificate_hash": "da879b86efb07b7f9b16786d44c1753bcab2e394"
+          }
+        },
+        {
+          "client_id": "118657676090-ffkptu053b1hno955u609ii8irtn7bum.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBT1aTPxIuhsrZhmBj6SPp66INpcUhWV0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "118657676090-ffkptu053b1hno955u609ii8irtn7bum.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "118657676090-4oris65mk8osjbg83davf9jlt0isf6o2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.startup.eventure.eventure"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118657676090:android:f2fd4684d45aa770f65603",
+        "android_client_info": {
+          "package_name": "com.oqimholding.eventure"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "118657676090-52b99g6l6gcvs25mp4dl7ck8i73i2jm6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.oqimholding.eventure",
+            "certificate_hash": "17842179ef0e5616ea96c7d4b0bcc5bb9dd268e1"
+          }
+        },
+        {
+          "client_id": "118657676090-e6qbp5ooi2v72pm48brbtnapb71liqr6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.oqimholding.eventure",
+            "certificate_hash": "da759dff94dd45f22a9f5edb28c432dfee476157"
+          }
+        },
+        {
+          "client_id": "118657676090-ptcp7n5e4v2h983hkff2erbm07av9jae.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.oqimholding.eventure",
+            "certificate_hash": "da879b86efb07b7f9b16786d44c1753bcab2e394"
+          }
+        },
+        {
+          "client_id": "118657676090-ffkptu053b1hno955u609ii8irtn7bum.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBT1aTPxIuhsrZhmBj6SPp66INpcUhWV0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "118657676090-ffkptu053b1hno955u609ii8irtn7bum.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
